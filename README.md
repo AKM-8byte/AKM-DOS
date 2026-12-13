@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # AKM-DOS
 
 AKM-DOS, Python ile geliştirilmiş deneysel ve Windows odaklı bir komut sistemi / mini masaüstü ortamı projesidir.
